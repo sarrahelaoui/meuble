@@ -1,0 +1,377 @@
+
+/* HORIZONTAL SCROLL IMAGES */
+.scroll-images {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 60px;
+    padding: 60px;
+    background-color: #fff;
+    scroll-behavior: smooth;
+}
+.scroll-images img {
+    width: 550px;
+    height: 420px;
+    border-radius: 15px;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.scroll-images::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-images img:hover {
+    transform: scale(1.03);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav {
+    background-color: #222;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    background-color: #444;
+}
+
+/* =========================
+   HEADER
+========================= */
+h2 {
+    color: #222;
+    text-align: center;
+    margin: 30px 0;
+    font-size: 32px;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+#about {
+    max-width: 900px;
+    margin: 0 auto 50px auto;
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+#about h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#about p {
+    font-size: 17px;
+    color: #555;
+}
+
+/* =========================
+   SHOP SECTION
+========================= */
+.types-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.type-card {
+    background-color: #fff;
+    width: 240px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.type-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.type-card img {
+    width: 100%;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.type-card img:hover {
+    transform: scale(1.05);
+}
+
+.type-card p {
+    margin: 15px 0 10px 0;
+    font-weight: 600;
+    color: #333;
+    font-size: 16px;
+}
+
+/* =========================
+   QUANTITY CONTROLS
+========================= */
+.qty-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.qty-controls input[type=number] {
+    width: 50px;
+    text-align: center;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.qty-controls button {
+    padding: 5px 10px;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.qty-controls button:hover {
+    background-color: #555;
+}
+
+/* =========================
+   MODAL POPUP
+========================= */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    inset: 0;
+    background-color: rgba(0,0,0,0.6);
+    padding-top: 80px;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    width: 380px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s ease;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666;
+}
+
+.close:hover {
+    color: #e60000;
+}
+
+.modal-content h3 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.modal-content p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.modal-content input[type=number] {
+    width: 60px;
+    text-align: center;
+    padding: 5px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.modal-content button {
+    padding: 10px 20px;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.modal-content button:hover {
+    background-color: #555;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #222;
+    color: white;
+    font-size: 15px;
+    margin-top: 50px;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .types-container {
+        gap: 20px;
+    }
+    .type-card {
+        width: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .type-card {
+        width: 90%;
+    }
+    .modal-content {
+        width: 90%;
+    }
+}
+
+
+
+/* ===== FORMULAIRE ===== */
+form {
+    max-width: 500px;
+    margin: 0 auto 50px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+fieldset {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #ff9800;
+    outline: none;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    cursor: pointer;
+    padding: 12px 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"] {
+    background-color: #ff9800;
+    color: #fff;
+}
+
+input[type="submit"]:hover {
+    background-color: #e68900;
+}
+
+input[type="reset"] {
+    background-color: #ccc;
+    color: #333;
+}
+
+input[type="reset"]:hover {
+    background-color: #aaa;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+        (function(){
+            emailjs.init("YOUR_PUBLIC_KEY"); // replace with your public key
+        })();
+    </script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<h2>Contactez-nous</h2>
+<form id="contact-form">
+    <fieldset>
+        <legend>Vos coordonnées</legend>
+        <p>
+            <label for="nom">Nom :</label>
+            <input type="text" name="nom" id="nom" required><br>
+            <label for="prenom">Prénom :</label>
+            <input type="text" name="prenom" id="prenom" required><br>
+            <label for="email">Email :</label>
+            <input type="email" name="email" id="email" required><br>
+            <label for="commentaire">Commentaire :</label><br>
+            <textarea name="commentaire" id="commentaire" rows="5" placeholder="Votre message..." required></textarea>
+        </p>
+    </fieldset>
+    <input type="submit" value="Envoyer">
+    <input type="reset" value="Effacer">
+</form>
+
+<footer>
+    <p>&copy; 2025 Simple E-Commerce. Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>

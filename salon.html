@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>salon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<!-- HEADER -->
+<h2 style="text-align:center; margin-top:30px;">salon</h2>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>À propos de nos salon</h2>
+    <p>Découvrez nos salonx modernes et ergonomiques, adaptés à tous vos espaces de travail : du bois clair élégant aux matériaux contemporains comme le métal et le verre.</p>
+</section>
+
+<!-- SHOP SECTION -->
+<section id="shop">
+    <h2>Nos salon</h2>
+    <div class="types-container">
+        <!-- salon 1 -->
+        <div class="type-card">
+            <img src="images/salon/salon3.png" 
+                 alt="salon moderne en bois clair"
+                 onclick="openModal(
+                    'salon moderne en bois clair',
+                    'Ce salon est fabriqué en bois clair de haute qualité, avec une finition lisse et élégante. Il offre une grande surface de travail parfaite pour ordinateur, écran ou documents. Sa structure est stable et résistante, idéal pour un salon à domicile ou espace de travail moderne.',
+                    1200,
+                    'salon1Qty'
+                 )">
+            <p>salon moderne en bois clair</p>
+            <div class="qty-controls">
+                <button class="btn-black" onclick="changeQuantity('salon1Qty','minus')">-</button>
+                <input type="number" id="salon1Qty" value="1" min="1">
+                <button class="btn-black" onclick="changeQuantity('salon1Qty','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- salon 2 -->
+        <div class="type-card">
+            <img src="images/salon/salon7.png" 
+                 alt="salon ergonomique en métal et verre"
+                 onclick="openModal(
+                    'salon ergonomique en métal et verre',
+                    'salon en métal noir avec plateau en verre trempé. Design moderne et ergonomique, parfait pour votre espace de travail.',
+                    500,
+                    'salon2Qty'
+                 )">
+            <p>salon ergonomique en métal et verre</p>
+            <div class="qty-controls">
+                <button class="btn-black" onclick="changeQuantity('salon2Qty','minus')">-</button>
+                <input type="number" id="salon2Qty" value="1" min="1">
+                <button class="btn-black" onclick="changeQuantity('salon2Qty','plus')">+</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3 id="modalTitle"></h3>
+        <p>Description : <span id="modalDescription"></span></p>
+        <p>Prix : <span id="modalPrice"></span> €</p>
+
+        <div>
+            Quantité :
+            <input type="number" id="modalQty" value="1" min="1">
+        </div>
+
+        <button class="btn-black" onclick="alert('Ajouté au panier !')">Ajouter au panier</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 MEUBLATEX</p>
+</footer>
+
+</body>
+</html>

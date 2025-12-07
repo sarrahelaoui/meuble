@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Chambre</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<h2 style="text-align:center; margin-top:30px;">chambre</h2>
+
+<!-- SHOP SECTION -->
+<div class="types-container">
+
+    <!-- ITEM 1 -->
+    <div class="type-card">
+        <img src="images/chambre/img1.png" 
+             alt="chambre moderne en bois clair"
+             onclick="openModal(
+                'chambre moderne en bois clair',
+                'Ce chambre est fabriqué en bois clair de haute qualité, avec une finition lisse et élégante. Il offre une grande surface de travail, parfaite pour un ordinateur portable, un écran ou des documents.',
+                1200,
+                'qtyB1'
+             )">
+        <p>chambre moderne en bois clair</p>
+
+        <div class="qty-controls">
+            <button onclick="changeQuantity('qtyB1','minus')">-</button>
+            <input type="number" id="qtyB1" value="1" min="1">
+            <button onclick="changeQuantity('qtyB1','plus')">+</button>
+        </div>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="type-card">
+        <img src="images/chambre/img5.png" 
+             alt="chambre ergonomique en métal et verre"
+             onclick="openModal(
+                'chambre ergonomique en métal et verre',
+                'chambre en métal noir avec plateau en verre trempé.',
+                500,
+                'qtyB2'
+             )">
+        <p>chambre ergonomique en métal et verre</p>
+
+        <div class="qty-controls">
+            <button onclick="changeQuantity('qtyB2','minus')">-</button>
+            <input type="number" id="qtyB2" value="1" min="1">
+            <button onclick="changeQuantity('qtyB2','plus')">+</button>
+        </div>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="type-card">
+        <img src="images/chambre/img4.png" 
+             alt="chambre compact moderne"
+             onclick="openModal(
+                'chambre compact moderne',
+                'Un chambre compact avec rangements intégrés, idéal pour optimiser l’espace.',
+                650,
+                'qtyB3'
+             )">
+        <p>chambre compact moderne</p>
+
+        <div class="qty-controls">
+            <button onclick="changeQuantity('qtyB3','minus')">-</button>
+            <input type="number" id="qtyB3" value="1" min="1">
+            <button onclick="changeQuantity('qtyB3','plus')">+</button>
+        </div>
+    </div>
+
+    <!-- ITEM 4 -->
+    <div class="type-card">
+        <img src="images/chambre/img3.png" 
+             alt="chambre minimaliste"
+             onclick="openModal(
+                'chambre minimaliste',
+                'Design simple, lignes épurées et finition moderne.',
+                550,
+                'qtyB4'
+             )">
+        <p>chambre minimaliste</p>
+
+        <div class="qty-controls">
+            <button onclick="changeQuantity('qtyB4','minus')">-</button>
+            <input type="number" id="qtyB4" value="1" min="1">
+            <button onclick="changeQuantity('qtyB4','plus')">+</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3 id="modalTitle"></h3>
+        <p>Description : <span id="modalDescription"></span></p>
+        <p>Prix : <span id="modalPrice"></span> €</p>
+
+        <div>
+            Quantité :
+            <input type="number" id="modalQty" value="1" min="1">
+        </div>
+
+        <button onclick="alert('Ajouté au panier !')">Ajouter au panier</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 MEUBLATEX</p>
+</footer>
+
+</body>
+</html>

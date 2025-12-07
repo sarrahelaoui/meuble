@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Rangement</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<h2 style="text-align:center; margin-top:30px;">Rangement</h2>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>À propos de nos rangements</h2>
+    <p>Découvrez nos solutions de rangement modernes et pratiques pour organiser votre espace de travail ou votre maison avec style.</p>
+</section>
+
+<!-- SHOP SECTION -->
+<section id="shop">
+    <h2>Nos rangements</h2>
+
+    <div class="types-container">
+
+        <!-- RANGEMENT 1 -->
+        <div class="type-card">
+            <img src="images/rangement/1.png" 
+                 alt="Armoire moderne en bois clair"
+                 onclick="openModal(
+                    'Armoire moderne en bois clair',
+                    'Armoire en bois clair de haute qualité avec finition lisse. Offre un grand espace de rangement pour vos documents et accessoires.',
+                    300,
+                    'range1Qty'
+                 )">
+            <p>Armoire moderne en bois clair</p>
+
+            <div class="qty-controls">
+                <button class="round-btn" onclick="changeQuantity('range1Qty','minus')">-</button>
+                <input type="number" id="range1Qty" value="1" min="1">
+                <button class="round-btn" onclick="changeQuantity('range1Qty','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- RANGEMENT 2 -->
+        <div class="type-card">
+            <img src="images/rangement/2.png" 
+                 alt="Étagère métal noir"
+                 onclick="openModal(
+                    'Étagère métal noir',
+                    'Étagère moderne en métal noir, idéale pour ranger livres et décorations avec style.',
+                    200,
+                    'range2Qty'
+                 )">
+            <p>Étagère métal noir</p>
+
+            <div class="qty-controls">
+                <button class="round-btn" onclick="changeQuantity('range2Qty','minus')">-</button>
+                <input type="number" id="range2Qty" value="1" min="1">
+                <button class="round-btn" onclick="changeQuantity('range2Qty','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- RANGEMENT 3 -->
+        <div class="type-card">
+            <img src="images/rangement/3.png" 
+                 alt="Commode bois et métal"
+                 onclick="openModal(
+                    'Commode bois et métal',
+                    'Commode combinant bois et métal pour un rangement pratique et esthétique.',
+                    450,
+                    'range3Qty'
+                 )">
+            <p>Commode bois et métal</p>
+
+            <div class="qty-controls">
+                <button class="round-btn" onclick="changeQuantity('range3Qty','minus')">-</button>
+                <input type="number" id="range3Qty" value="1" min="1">
+                <button class="round-btn" onclick="changeQuantity('range3Qty','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- RANGEMENT 4 -->
+        <div class="type-card">
+            <img src="images/rangement/4.png" 
+                 alt="Bibliothèque blanche"
+                 onclick="openModal(
+                    'Bibliothèque blanche',
+                    'Bibliothèque élégante et moderne, parfaite pour organiser livres et objets décoratifs.',
+                    380,
+                    'range4Qty'
+                 )">
+            <p>Bibliothèque blanche</p>
+
+            <div class="qty-controls">
+                <button class="round-btn" onclick="changeQuantity('range4Qty','minus')">-</button>
+                <input type="number" id="range4Qty" value="1" min="1">
+                <button class="round-btn" onclick="changeQuantity('range4Qty','plus')">+</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3 id="modalTitle"></h3>
+        <p>Description : <span id="modalDescription"></span></p>
+        <p>Prix : <span id="modalPrice"></span> €</p>
+
+        <div>
+            Quantité :
+            <input type="number" id="modalQty" value="1" min="1">
+        </div>
+
+        <button onclick="alert('Ajouté au panier !')">Ajouter au panier</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 MEUBLATEX</p>
+</footer>
+
+</body>
+</html>

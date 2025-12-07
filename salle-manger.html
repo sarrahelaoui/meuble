@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Salle à manger</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#shop">Shop</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<!-- HEADER -->
+<h2 style="text-align:center; margin-top:30px;">Salle à manger</h2>
+
+<!-- SHOP SECTION -->
+<section id="shop">
+    <h2>Nos produits</h2>
+    <div class="types-container">
+        <!-- ITEM 1 -->
+        <div class="type-card">
+            <img src="images/manger/1.png" 
+                 alt="Salle à manger moderne en bois clair"
+                 onclick="openModal('Salle à manger moderne en bois clair','Ce salle à manger est fabriqué en bois clair de haute qualité, avec une finition lisse et élégante. Il est stable et parfait pour un intérieur moderne.',1200,'qty1')">
+            <p>Salle à manger moderne en bois clair</p>
+            <div class="qty-controls">
+                <button class="black-btn" onclick="changeQuantity('qty1','minus')">-</button>
+                <input type="number" id="qty1" value="1" min="1">
+                <button class="black-btn" onclick="changeQuantity('qty1','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="type-card">
+            <img src="images/manger/2.png" 
+                 alt="Salle à manger ergonomique en métal et verre"
+                 onclick="openModal('Salle à manger ergonomique en métal et verre','Salle à manger en métal noir avec plateau en verre trempé, design moderne et robuste.',500,'qty2')">
+            <p>Salle à manger ergonomique en métal et verre</p>
+            <div class="qty-controls">
+                <button class="black-btn" onclick="changeQuantity('qty2','minus')">-</button>
+                <input type="number" id="qty2" value="1" min="1">
+                <button class="black-btn" onclick="changeQuantity('qty2','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="type-card">
+            <img src="images/manger/3.png" 
+                 alt="Salle à manger vintage"
+                 onclick="openModal('Salle à manger vintage','Salle à manger au style vintage en bois et métal, parfait pour un intérieur rétro chic.',550,'qty3')">
+            <p>Salle à manger vintage</p>
+            <div class="qty-controls">
+                <button class="black-btn" onclick="changeQuantity('qty3','minus')">-</button>
+                <input type="number" id="qty3" value="1" min="1">
+                <button class="black-btn" onclick="changeQuantity('qty3','plus')">+</button>
+            </div>
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="type-card">
+            <img src="images/manger/4.png" 
+                 alt="Salle à manger en bois massif"
+                 onclick="openModal('Salle à manger en bois massif','Une table et chaises en bois massif, durable et élégante, pour un style naturel.',800,'qty4')">
+            <p>Salle à manger en bois massif</p>
+            <div class="qty-controls">
+                <button class="black-btn" onclick="changeQuantity('qty4','minus')">-</button>
+                <input type="number" id="qty4" value="1" min="1">
+                <button class="black-btn" onclick="changeQuantity('qty4','plus')">+</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3 id="modalTitle"></h3>
+        <p>Description : <span id="modalDescription"></span></p>
+        <p>Prix : <span id="modalPrice"></span> €</p>
+
+        <div>
+            Quantité :
+            <input type="number" id="modalQty" value="1" min="1">
+        </div>
+
+        <button class="black-btn" onclick="alert('Ajouté au panier !')">Ajouter au panier</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 MEUBLATEX</p>
+</footer>
+
+</body>
+</html>
